@@ -2,13 +2,13 @@
 ::1             ip6-localhost
 
 ### dns.malw.link: hosts file
-# Последнее обновление: 11 октября 2026
+# Последнее обновление: 14 ноября 2026
 
 185.31.40.18 test.dns.malw.link
 130.255.77.28 ntc.party
 179.254.166.171 game.clashroyaleapp.com
 164.5.224.81 gamea.clashofclans.com
-179.254.166.174 game.brawlstarsgame.com
+48.102.233.174 game.brawlstarsgame.com
 179.254.166.171 game.mocogame.com
 57.144.248.34 instagram.com
 57.144.248.34 www.instagram.com
@@ -17,225 +17,218 @@
 57.144.248.34 help.instagram.com
 
 # OpenAI
-143.20.64.55 chatgpt.com
-143.20.64.55 ab.chatgpt.com
-143.20.64.55 auth.openai.com
-143.20.64.55 auth0.openai.com
-143.20.64.55 platform.openai.com
-143.20.64.55 cdn.oaistatic.com
-143.20.64.55 files.oaiusercontent.com
-143.20.64.55 tcr9i.chat.openai.com
-143.20.64.55 webrtc.chatgpt.com
-143.20.64.55 android.chat.openai.com
-143.20.64.55 api.openai.com
-143.20.64.55 operator.chatgpt.com
-143.20.64.55 sora.chatgpt.com
-143.20.64.55 videos.openai.com
-143.20.64.55 ios.chat.openai.com
-143.20.64.55 cdn.platform.openai.com
-143.20.64.55 developers.openai.com
-143.20.64.55 sdmntprukwest.oaiusercontent.com
-143.20.64.55 sdmntpritalynorth.oaiusercontent.com
-143.20.64.55 sdmntprpolandcentral.oaiusercontent.com
-143.20.64.55 sdmntprnortheu.oaiusercontent.com
+217.60.179.6 chatgpt.com
+217.60.179.6 ab.chatgpt.com
+217.60.179.6 auth.openai.com
+217.60.179.6 auth0.openai.com
+217.60.179.6 platform.openai.com
+217.60.179.6 cdn.oaistatic.com
+217.60.179.6 files.oaiusercontent.com
+217.60.179.6 tcr9i.chat.openai.com
+217.60.179.6 webrtc.chatgpt.com
+217.60.179.6 android.chat.openai.com
+217.60.179.6 api.openai.com
+217.60.179.6 operator.chatgpt.com
+217.60.179.6 sora.chatgpt.com
+217.60.179.6 videos.openai.com
+217.60.179.6 ios.chat.openai.com
+217.60.179.6 cdn.platform.openai.com
+217.60.179.6 developers.openai.com
+217.60.179.6 sdmntprukwest.oaiusercontent.com
+217.60.179.6 sdmntpritalynorth.oaiusercontent.com
+217.60.179.6 sdmntprpolandcentral.oaiusercontent.com
+217.60.179.6 sdmntprnortheu.oaiusercontent.com
 
 # Microsoft
-143.20.64.55 copilot.microsoft.com
-143.20.64.55 sydney.bing.com
-143.20.64.55 edgeservices.bing.com
-143.20.64.55 rewards.bing.com
-143.20.64.55 xsts.auth.xboxlive.com
-143.20.64.55 xgpuwebf2p.gssv-play-prod.xboxlive.com
-143.20.64.55 xgpuweb.gssv-play-prod.xboxlive.com
+217.60.179.6 copilot.microsoft.com
+217.60.179.6 sydney.bing.com
+217.60.179.6 edgeservices.bing.com
+217.60.179.6 rewards.bing.com
+217.60.179.6 xsts.auth.xboxlive.com
+217.60.179.6 xgpuwebf2p.gssv-play-prod.xboxlive.com
+217.60.179.6 xgpuweb.gssv-play-prod.xboxlive.com
 
 # Spotify
-143.20.64.55 api.spotify.com
-143.20.64.55 login5.spotify.com
-143.20.64.55 encore.scdn.co
-143.20.64.55 gew1-spclient.spotify.com
-143.20.64.55 spclient.wg.spotify.com
-143.20.64.55 api-partner.spotify.com
-143.20.64.55 aet.spotify.com
-143.20.64.55 www.spotify.com
-143.20.64.55 accounts.spotify.com
-143.20.64.55 open.spotify.com
-143.20.64.55 accounts.scdn.co
-143.20.64.55 gew1-dealer.spotify.com
-143.20.64.55 www-growth.scdn.co
+217.60.179.6 api.spotify.com
+217.60.179.6 login5.spotify.com
+217.60.179.6 encore.scdn.co
+217.60.179.6 gew1-spclient.spotify.com
+217.60.179.6 spclient.wg.spotify.com
+217.60.179.6 api-partner.spotify.com
+217.60.179.6 www.spotify.com
+217.60.179.6 accounts.spotify.com
+217.60.179.6 open.spotify.com
+217.60.179.6 accounts.scdn.co
+217.60.179.6 gew1-dealer.spotify.com
+217.60.179.6 www-growth.scdn.co
 
 # GitHub Copilot
-#143.20.64.55 api.github.com
-143.20.64.55 api.individual.githubcopilot.com
-143.20.64.55 proxy.individual.githubcopilot.com
+#217.60.179.6 api.github.com
+217.60.179.6 api.individual.githubcopilot.com
+217.60.179.6 proxy.individual.githubcopilot.com
 
 # JetBrains
-143.20.64.55 datalore.jetbrains.com
-143.20.64.55 plugins.jetbrains.com
-143.20.64.55 download.jetbrains.com
-143.20.64.55 api.jetbrains.ai
-143.20.64.55 account.jetbrains.com
+217.60.179.6 datalore.jetbrains.com
+217.60.179.6 plugins.jetbrains.com
+217.60.179.6 download.jetbrains.com
+217.60.179.6 api.jetbrains.ai
+217.60.179.6 account.jetbrains.com
 
 # ElevenLabs
-143.20.64.55 elevenlabs.io
-143.20.64.55 api.us.elevenlabs.io
-143.20.64.55 elevenreader.io
-143.20.64.55 api.elevenlabs.io
-143.20.64.55 help.elevenlabs.io
+217.60.179.6 elevenlabs.io
+217.60.179.6 api.us.elevenlabs.io
+217.60.179.6 elevenreader.io
+217.60.179.6 api.elevenlabs.io
+217.60.179.6 help.elevenlabs.io
 
 # Grok
-143.20.64.55 grok.com
-143.20.64.55 accounts.x.ai
-143.20.64.55 assets.grok.com
-
-# 204.12.192.222 api-stream.twitter.com
-# 204.12.192.222 api.twitter.com
-# 204.12.192.222 pbs.twimg.com
-# 204.12.192.222 video.twimg.com
-# 204.12.192.222 api.x.com
-# 204.12.192.222 x.com
-# 204.12.192.222 graph.facebook.com
+217.60.179.6 grok.com
+217.60.179.6 accounts.x.ai
+217.60.179.6 assets.grok.com
 
 # Tidal
-143.20.64.55 api.tidal.com
-143.20.64.55 listen.tidal.com
-143.20.64.55 login.tidal.com
-143.20.64.55 auth.tidal.com
-143.20.64.55 link.tidal.com
-143.20.64.55 dd.tidal.com
-143.20.64.55 resources.tidal.com
-143.20.64.55 images.tidal.com
-143.20.64.55 geolocation.onetrust.com
-143.20.64.55 api.squareup.com
-143.20.64.55 api-global.squareup.com
+217.60.179.6 api.tidal.com
+217.60.179.6 listen.tidal.com
+217.60.179.6 login.tidal.com
+217.60.179.6 auth.tidal.com
+217.60.179.6 link.tidal.com
+217.60.179.6 dd.tidal.com
+217.60.179.6 resources.tidal.com
+217.60.179.6 images.tidal.com
+217.60.179.6 geolocation.onetrust.com
+217.60.179.6 api.squareup.com
+217.60.179.6 api-global.squareup.com
 
 # Supercell
-143.20.64.55 cdn.id.supercell.com
-143.20.64.55 security.id.supercell.com
-143.20.64.55 accounts.supercell.com
-143.20.64.55 game-assets.clashroyaleapp.com
-143.20.64.55 game-assets.clashofclans.com
-143.20.64.55 clashofclans.inbox.supercell.com
-143.20.64.55 game-assets.brawlstarsgame.com
-143.20.64.55 store.supercell.com
+217.60.179.6 cdn.id.supercell.com
+217.60.179.6 security.id.supercell.com
+217.60.179.6 accounts.supercell.com
+217.60.179.6 game-assets.clashroyaleapp.com
+217.60.179.6 game-assets.clashofclans.com
+217.60.179.6 clashofclans.inbox.supercell.com
+217.60.179.6 game-assets.brawlstarsgame.com
+217.60.179.6 store.supercell.com
 
 # DeepL
-143.20.64.55 deepl.com
-143.20.64.55 www.deepl.com
-143.20.64.55 www2.deepl.com
-143.20.64.55 login-wall.deepl.com
-143.20.64.55 w.deepl.com
-143.20.64.55 s.deepl.com
-143.20.64.55 dict.deepl.com
-143.20.64.55 ita-free.www.deepl.com
-143.20.64.55 write-free.www.deepl.com
-143.20.64.55 experimentation.deepl.com
-143.20.64.55 experimentation-grpc.deepl.com
-143.20.64.55 ita-free.app.deepl.com
-143.20.64.55 shield.deepl.com
-143.20.64.55 ott.deepl.com
-143.20.64.55 api-free.deepl.com
-143.20.64.55 backend.deepl.com
-143.20.64.55 clearance.deepl.com
-143.20.64.55 errortracking.deepl.com
-143.20.64.55 auth.deepl.com
-143.20.64.55 oneshot-free.www.deepl.com
-143.20.64.55 checkout.www.deepl.com
-143.20.64.55 gtm.deepl.com
-143.20.64.55 voice-proxy.www.deepl.com
+217.60.179.6 deepl.com
+217.60.179.6 www.deepl.com
+217.60.179.6 www2.deepl.com
+217.60.179.6 login-wall.deepl.com
+217.60.179.6 w.deepl.com
+217.60.179.6 dict.deepl.com
+217.60.179.6 ita-free.www.deepl.com
+217.60.179.6 write-free.www.deepl.com
+217.60.179.6 ita-free.app.deepl.com
+217.60.179.6 shield.deepl.com
+217.60.179.6 ott.deepl.com
+217.60.179.6 api-free.deepl.com
+217.60.179.6 backend.deepl.com
+217.60.179.6 clearance.deepl.com
+217.60.179.6 errortracking.deepl.com
+217.60.179.6 auth.deepl.com
+217.60.179.6 oneshot-free.www.deepl.com
+217.60.179.6 checkout.www.deepl.com
+217.60.179.6 gtm.deepl.com
+217.60.179.6 voice-proxy.www.deepl.com
 
-143.20.64.55 ita-app.kef.free.deepl.com
+
+217.60.179.6 ita-app.kef.free.deepl.com
 # 45.155.204.190 ingest.de.sentry.io
 # 45.155.204.190 featureassets.org
 # 45.155.204.190 prodregistryv2.org
 
 # Deezer
-143.20.64.55 deezer.com
-143.20.64.55 www.deezer.com
-143.20.64.55 payment.deezer.com
+217.60.179.6 deezer.com
+217.60.179.6 www.deezer.com
+217.60.179.6 payment.deezer.com
 
 # Weather.com
-143.20.64.55 weather.com
-143.20.64.55 upsx.weather.com
+217.60.179.6 weather.com
+217.60.179.6 upsx.weather.com
 
 # Google
-179.254.166.174 api.fitbit.com
-179.254.166.174 fitbit-pa.googleapis.com
-179.254.166.174 fitbitvestibuleshim-pa.googleapis.com
-179.254.166.174 fitbit.google.com
-179.254.166.174 gemini.google.com
-179.254.166.174 aistudio.google.com
-179.254.166.174 generativelanguage.googleapis.com
-179.254.166.174 aitestkitchen.withgoogle.com
-179.254.166.174 aisandbox-pa.googleapis.com
-179.254.166.174 webchannel-alkalimakersuite-pa.clients6.google.com
-179.254.166.174 alkalimakersuite-pa.clients6.google.com
-179.254.166.174 assistant-s3-pa.googleapis.com
-179.254.166.174 proactivebackend-pa.googleapis.com
-179.254.166.174 robinfrontend-pa.googleapis.com
-179.254.166.174 o.pki.goog
-179.254.166.174 labs.google
-179.254.166.174 notebooklm.google.com
-179.254.166.174 jules.google.com
-179.254.166.174 stitch.withgoogle.com
+48.102.233.174 api.fitbit.com
+48.102.233.174 fitbit-pa.googleapis.com
+48.102.233.174 fitbitvestibuleshim-pa.googleapis.com
+48.102.233.174 fitbit.google.com
+48.102.233.174 gemini.google.com
+48.102.233.174 geminiweb-pa.clients6.google.com
+48.102.233.174 aistudio.google.com
+48.102.233.174 generativelanguage.googleapis.com
+48.102.233.174 aitestkitchen.withgoogle.com
+48.102.233.174 aisandbox-pa.googleapis.com
+48.102.233.174 webchannel-alkalimakersuite-pa.clients6.google.com
+48.102.233.174 alkalimakersuite-pa.clients6.google.com
+48.102.233.174 assistant-s3-pa.googleapis.com
+48.102.233.174 proactivebackend-pa.googleapis.com
+48.102.233.174 robinfrontend-pa.googleapis.com
+48.102.233.174 o.pki.goog
+48.102.233.174 labs.google
+48.102.233.174 notebooklm.google.com
+48.102.233.174 jules.google.com
+48.102.233.174 stitch.withgoogle.com
+48.102.233.174 flow.google.com
+48.102.233.174 notebook.google.com
 
 # Claude
-143.20.64.55 claude.ai
-143.20.64.55 console.anthropic.com
-143.20.64.55 api.anthropic.com
-143.20.64.55 platform.claude.com
-143.20.64.55 a.claude.ai
+217.60.179.6 claude.ai
+217.60.179.6 console.anthropic.com
+217.60.179.6 api.anthropic.com
+217.60.179.6 platform.claude.com
+217.60.179.6 a.claude.ai
 
 # Linear
-143.20.64.55 linear.app
-143.20.64.55 client-api.linear.app
-143.20.64.55 static.linear.app
-143.20.64.55 constellation.linear.app
-143.20.64.55 uploads.linear.app
-143.20.64.55 public.linear.app
-143.20.64.55 s.linear.app
+217.60.179.6 linear.app
+217.60.179.6 client-api.linear.app
+217.60.179.6 static.linear.app
+217.60.179.6 constellation.linear.app
+217.60.179.6 uploads.linear.app
+217.60.179.6 public.linear.app
+217.60.179.6 s.linear.app
 
 # Twitch
-143.20.64.55 usher.ttvnw.net
-132.243.112.221 gql.twitch.tv
+217.60.179.6 usher.ttvnw.net
+217.60.179.6 gql.twitch.tv
 
 # Notion
-143.20.64.55 www.notion.so
-143.20.64.55 calendar.notion.so
-143.20.64.55 app.notion.com
+217.60.179.6 www.notion.so
+217.60.179.6 calendar.notion.so
+217.60.179.6 app.notion.com
 
 # Canva
-143.20.64.55 www.canva.com
-143.20.64.55 content-management-files.canva.com
-143.20.64.55 static.canva.com
+217.60.179.6 www.canva.com
+217.60.179.6 content-management-files.canva.com
+217.60.179.6 static.canva.com
 
 # TikTok
 217.60.179.6 www.tiktok.com
 
 # Web Archive
-143.20.64.55 web.archive.org
+217.60.179.6 web.archive.org
 
 # NVIDIA
-143.20.64.55 developer.nvidia.com
+217.60.179.6 developer.nvidia.com
 
 # Parsec
-143.20.64.55 builds.parsec.app
+217.60.179.6 builds.parsec.app
 
 # Truth Social
-143.20.64.55 truthsocial.com
-143.20.64.55 static-assets-1.truthsocial.com
+217.60.179.6 truthsocial.com
+217.60.179.6 static-assets-1.truthsocial.com
 
 # Imgur
-143.20.64.55 api.imgur.com
+217.60.179.6 api.imgur.com
 
 # Dyson
-143.20.64.55 dyson.com
-143.20.64.55 www.dyson.com
-143.20.64.55 www.dyson.fr
+217.60.179.6 dyson.com
+217.60.179.6 www.dyson.com
+217.60.179.6 www.dyson.fr
 
 # Patreon
 217.60.179.6 patreon.com
-143.20.64.55 www.patreon.com
+217.60.179.6 www.patreon.com
 
 # Блокировка
+
 
 ### dns.malw.link: end hosts file
